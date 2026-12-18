@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "notes": "Tich hop them HEALER Antidetect (Hidemium API :2222) vao che do trinh duyet",
+  "version": "1.0.2",
+  "notes": "Sua API tao Profile Hidemium sang /create-profile-custom?is_local=true",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-17T16:26:38.691Z"
+  "updatedAt": "2026-12-18T01:01:19.706Z"
 }
