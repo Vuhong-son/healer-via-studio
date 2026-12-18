@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "notes": "Tu dong doi 3.5s flush Cookies/Session xuong o cung + dong em bang browser.close() cho tat ca tac vu",
+  "version": "1.0.6",
+  "notes": "Tu dong do dung Extension ID cua Get Token Cookie qua Target.getTargets va bo qua tab blocked",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-18T09:26:43.517Z"
+  "updatedAt": "2026-12-18T09:51:43.901Z"
 }
