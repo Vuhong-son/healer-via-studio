@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "notes": "Sua API tao Profile Hidemium sang /create-profile-custom?is_local=true",
+  "version": "1.0.3",
+  "notes": "Dong Profile Hidemium em bang Browser.close() truoc khi goi /closeProfile de giu nguyen cookie & phien dang nhap",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-18T01:01:19.706Z"
+  "updatedAt": "2026-12-18T08:53:12.034Z"
 }
