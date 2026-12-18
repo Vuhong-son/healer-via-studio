@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "notes": "Tu dong do dung Extension ID cua Get Token Cookie qua Target.getTargets va bo qua tab blocked",
+  "version": "1.0.7",
+  "notes": "Them tuy chon Tat tab thua khi xong ngay canh Dong Chrome khi xong",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-18T09:51:43.901Z"
+  "updatedAt": "2026-12-18T10:14:45.251Z"
 }
