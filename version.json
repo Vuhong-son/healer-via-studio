@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "notes": "Giu nguyen tat ca tab/phien cu (--restore-last-session) va luon mo 1 tab moi khi chay tac vu",
+  "version": "1.0.5",
+  "notes": "Tu dong doi 3.5s flush Cookies/Session xuong o cung + dong em bang browser.close() cho tat ca tac vu",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-18T09:06:22.168Z"
+  "updatedAt": "2026-12-18T09:26:43.517Z"
 }
