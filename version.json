@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "notes": "Dong Profile Hidemium em bang Browser.close() truoc khi goi /closeProfile de giu nguyen cookie & phien dang nhap",
+  "version": "1.0.4",
+  "notes": "Giu nguyen tat ca tab/phien cu (--restore-last-session) va luon mo 1 tab moi khi chay tac vu",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-18T08:53:12.034Z"
+  "updatedAt": "2026-12-18T09:06:22.168Z"
 }
