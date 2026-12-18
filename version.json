@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "notes": "Tu dong lay ma 2FA dien vao trang two_factor Meta + uu tien giu tab www.facebook.com",
+  "version": "1.0.10",
+  "notes": "Chia se RUNNING_PORTS toan cuc trong HidemiumClient de auto 2FA & tat tab thua hoat dong on dinh",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-18T10:36:54.979Z"
+  "updatedAt": "2026-12-18T10:42:40.575Z"
 }
