@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "notes": "Chia se RUNNING_PORTS toan cuc trong HidemiumClient de auto 2FA & tat tab thua hoat dong on dinh",
+  "version": "1.0.11",
+  "notes": "Them /api/vias/scan-pages quet Fanpage truc tiep tu Hidemium Browser cua Via LIVE de dong bo 1-Click sang Page Studio",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-18T10:42:40.575Z"
+  "updatedAt": "2026-12-19T08:14:00.000Z"
 }
