@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "notes": "Dong bo via.pages (20+ Fanpage quet tu trinh duyet khong can Token) thang vao Kho Quan Ly Page",
+  "version": "1.0.15",
+  "notes": "Fix Quet Page khi server moi khoi dong lai (luon gan CDP Puppeteer de mo tab quet, khong bao null newPage)",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-20T20:35:00.000Z"
+  "updatedAt": "2026-12-20T20:42:00.000Z"
 }
