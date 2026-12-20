@@ -1,6 +1,6 @@
 {
-  "version": "1.0.13",
-  "notes": "Fix refreshState() sau khi Quet Page (da quet thanh cong 20 Fanpage)",
+  "version": "1.0.14",
+  "notes": "Dong bo via.pages (20+ Fanpage quet tu trinh duyet khong can Token) thang vao Kho Quan Ly Page",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-20T20:31:00.000Z"
+  "updatedAt": "2026-12-20T20:35:00.000Z"
 }
