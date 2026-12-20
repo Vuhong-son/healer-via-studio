@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "notes": "Them /api/vias/scan-pages quet Fanpage truc tiep tu Hidemium Browser cua Via LIVE de dong bo 1-Click sang Page Studio",
+  "version": "1.0.12",
+  "notes": "Them nut Quet Page (bat GraphQL New Page Experience) + nut Day sang Page Studio ngay trong Kho Quan Ly Page",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-19T08:14:00.000Z"
+  "updatedAt": "2026-12-20T09:46:00.000Z"
 }
