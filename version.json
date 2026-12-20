@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15",
-  "notes": "Fix Quet Page khi server moi khoi dong lai (luon gan CDP Puppeteer de mo tab quet, khong bao null newPage)",
+  "version": "1.0.16",
+  "notes": "Giu truong pages trong normalizeVia (via-store.js) de luu & hien thi du 20 Fanpage da quet vao Kho Quan Ly Page",
   "downloadUrl": "https://raw.githubusercontent.com/Vuhong-son/healer-via-studio/main/app-update.zip",
-  "updatedAt": "2026-12-20T20:42:00.000Z"
+  "updatedAt": "2026-12-20T20:49:00.000Z"
 }
